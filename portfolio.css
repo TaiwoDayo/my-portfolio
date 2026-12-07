@@ -433,3 +433,11 @@ body{
         flex: 1 1 100%;
     }
 }
+
+@media (hover: none) {
+    .skill-item:actice,
+    .project-card:active {
+        transform: translateY(-5px);
+        border-color: var(--gold-color);
+    }
+}
