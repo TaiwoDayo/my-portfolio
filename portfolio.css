@@ -326,6 +326,21 @@ body{
     font-size: 0.8rem;
 }
 
+.project-link {
+    display: inline-block;
+    color: var(--gold-color);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: color 0.3s ease;
+}
+
+.project-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
 /*=====================
   CONTACT SECTION
 ============================*/
@@ -354,22 +369,29 @@ body{
 .contact-links {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
     flex-wrap: wrap;
 }
 
 .contact-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
     text-decoration: none;
     color: var(--gold-color);
     border: 1px solid var(--gold-color);
-    padding: 12px 24px;
     border-radius: 5px;
+    font-size: 1.3rem;
     transition: all 0.3s ease;
 }
 
 .contact-link:hover {
     background-color: var(--gold-color);
     color: var(--bg-color);
+    transform: translateY(-5px);
 }
 
 /*===================
