@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #635f5f;
+    height: 100vh;
+    height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 15px 10px;
+    overflow: hidden;
+}
+
+.todo-container {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 750px;
+
+    height: 100%;
+    min-height: 0;
+
+    margin: 0 auto;
+    padding: 20px;
+
+    border-radius: 12px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#taskCount {
+    margin-bottom: 15px;
+}
+
+#taskCount span {
+    padding: 3px 8px;
+    border-radius: 12px;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
+.task-input-container {
+    display: flex;
+    align-items: center;
+}
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.tasks-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px; 
+}
+li {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 10px 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    cursor: pointer;
+}
+li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+li button {
+    padding: 6px 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+li button:hover {
+    opacity: 0.8;
+}
+
+li span {
+    overflow-wrap: anywhere;
+}
+
+
+li input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#taskInput {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    flex: 1;
+    min-width: 0;
+}
+#taskInput:focus {
+    border-color: #555;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.15);
+}
+#addButton {
+    padding: 10px 16px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-left: 10px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+#addButton:hover {
+    background-color: #333;
+    transform: translateY(-1px);
+}
+#allButton,
+#activeButton,
+#completedButton {
+    padding: 7px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+}
+#clearAllButton {
+    background-color: #ffdddd;
+    color: #b00000;
+    border-color: #b00000;
+    padding: 7px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+#clearAllButton:hover {
+    background-color: #ffcccc;
+}
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+#allButton.active-filter,
+#activeButton.active-filter,
+#completedButton.active-filter {
+    background-color: green;
+    color: white;
+}
+.highPriority {
+    color: red;
+    margin-right: 10px;
+    font-weight: bold;
+    border-color: red;
+    background-color: #ffcccc;
+}
+.mediumPriority {
+    color: orange;
+    margin-right: 10px;
+    font-weight: bold;
+    border-color: orange;
+    background-color: #ffe0b2;
+}
+.lowPriority {
+    color: green;
+    margin-right: 10px;
+    font-weight: bold;
+    border-color: green;
+    background-color: #ccffcc;
+}
+.highPriority,
+.mediumPriority,
+.lowPriority {
+    padding: 3px 7px;
+    border-radius: 5px;
+    border: 1px solid;
+    font-size: 12px;
+}
+.editButton {
+    background-color: #007bff;
+    color: white;
+}
+.saveButton {
+    background-color: green;
+    color: white;
+}
+.cancelButton {
+    background-color: #6c757d;
+    color: white;
+}
+.deleteButton {
+    background-color: #dc3545;
+    color: white;
+}
+.task-list-container {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+@media (min-width: 1024px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .todo-container {
+        height: 95%;
+        margin: auto;
+    }
+}
+
+@media (hover: none) {
+    li:active {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+}

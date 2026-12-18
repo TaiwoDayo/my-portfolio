@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="expenseTracker.css"> 
+    <!-- <link rel="stylesheet" href="test.css"> -->
+</head>
+<body>
+    <div class="dashboard-header">
+        <h1>Expense Tracker</h1>
+        <p>Manage your money, track your spending.</p>
+    </div>
+    
+    <div class="dashboard-layout">
+
+        <!--LEFT COLUMN: 60%-->
+        <div class="dashboard-left">
+            
+            <div class="balance-card">
+                <h2>Total Balance</h2>
+                <h1 id="totalBalance">N0.00</h1>
+            </div>
+
+            <div class="summary-cards">
+
+                <div class="summary-card income-card">
+                    <h3>Total Income</h3>
+                    <p id="totalIncome">N0.00</p>
+                </div>
+
+                <div class="summary-card expense-card">
+                    <h3>Total Expenses</h3>
+                    <p id="totalExpenses">N0.00</p>
+                </div>
+
+            </div>
+
+            <div class="transaction-form">
+                <h2>Add New Transaction</h2>
+
+                <input type="text" id="transactionName" placeholder="Transaction name">
+
+                <input type="number" id="transactionAmount" placeholder="Amount">
+
+                <select id="transactionType">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <button id="addTransactionButton">Add Transaction</button>
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN: 40%-->
+        <div class="dashboard-right">
+
+            <div class="transaction-history">
+                <h2>Transaction History</h2>
+
+                <div class="filter-buttons">
+                    <button id="allFilterButton" class="active">All</button>
+                    <button id="incomeFilterButton">Income</button>
+                    <button id="expenseFilterButton">Expense</button>
+                </div>
+
+                <ul id="transactionList">
+
+                </ul>
+            </div>
+
+            <button id="clearAllButton">Clear All Transaction</button>
+
+        </div>
+
+    </div>
+
+    <!-- Custom Popup -->
+     <div class="modal-overlay" id="customModal">
+        <div class="modal">
+
+            <h2 id="modalTitle">Notification</h2>
+
+            <p id="modalMessage">Message goes here</p>
+
+            <div class="modal-buttons">
+
+                <button id="modalCancel">Cancel</button>
+
+                <button id="modalConfirm">OK</button>
+
+            </div>
+
+        </div>
+
+     </div>
+
+   <script src="expenseTracker.js"></script> 
+</body>
+</html>

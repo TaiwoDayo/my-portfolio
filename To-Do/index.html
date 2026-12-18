@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do list</title>
+
+    <link rel="stylesheet" href="styletodo.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h1>My To-Do List</h1>
+        <p id="taskCount"><span>0</span> Tasks</p>
+        
+        <div class="task-input-container">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button id="addButton">Add Task</button>
+        </div>
+
+        <div class="tasks-controls">
+        <button id="allButton">All</button>
+        <button id="activeButton">Active</button>
+        <button id="completedButton">Completed</button>
+        <button id="clearAllButton">Clear All</button>
+        </div>
+
+        <div class="task-list-container">
+        <ul id="taskList"></ul>
+        </div>
+        
+        <script src="scriptToDo.js"></script>
+    </div>
+</body>
+</html
